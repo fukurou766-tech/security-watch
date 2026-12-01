@@ -1,6 +1,50 @@
 {
-  "updated": "2026-11-30 13:22 JST",
+  "updated": "2026-12-01 20:58 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-01",
+      "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
+      "description": "シックス・アパート株式会社が提供するMovable Typeには、OSコマンドインジェクションの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN73624238/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "movable typeにおけるosコマンドインジェクションの脆弱性 シックス・アパート株式会社が提供するmovable typeには、osコマンドインジェクションの脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-01",
+      "title": "Apache Struts 2における複数の脆弱性（2026年11月）",
+      "description": "The Apache Software Foundationから、Apache Struts 2の9件の脆弱性に対してアドバイザリが公開されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU91472227/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "apache struts 2における複数の脆弱性（2026年11月） the apache software foundationから、apache struts 2の9件の脆弱性に対してアドバイザリが公開されました。"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-11-30",
+      "title": "TYPO3 TYPO3 CMS — CVE-2026-125160",
+      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-125160",
+      "priority": "緊急（悪用確認）",
+      "search": "typo3 typo3 cms cve-2026-125160"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-11-30",
+      "title": "Rejetto HTTP File Server (HFS) — CVE-2026-61500",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-61500",
+      "priority": "緊急（悪用確認）",
+      "search": "rejetto http file server (hfs) cve-2026-61500"
+    },
     {
       "source": "JVN",
       "date": "2026-11-30",
@@ -486,17 +530,6 @@
       "search": "opensslにおける脆弱性に対するアップデート（2026年11月17日） openssl projectからopenssl security advisory [17th november 2026]が公開されました。"
     },
     {
-      "source": "JVN",
-      "date": "2026-11-18",
-      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年11月17日）",
-      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU99888632/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "cisa ics advisory / ics medical advisory（2026年11月17日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
-    },
-    {
       "source": "CISA KEV",
       "date": "2026-11-17",
       "title": "Perforce Puppet Enterprise — CVE-2026-115731",
@@ -506,17 +539,6 @@
       "cve": "CVE-2026-115731",
       "priority": "緊急（悪用確認）",
       "search": "perforce puppet enterprise cve-2026-115731"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-17",
-      "title": "プリザンターにおける複数の脆弱性",
-      "description": "株式会社インプリムが提供するプリザンターには、複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN02242982/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "プリザンターにおける複数の脆弱性 株式会社インプリムが提供するプリザンターには、複数の脆弱性が存在します。"
     },
     {
       "source": "CISA KEV",
@@ -583,28 +605,6 @@
       "cve": "CVE-2026-111560",
       "priority": "緊急（悪用確認）",
       "search": "barracuda networks multiple products cve-2026-111560"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-10",
-      "title": "Barracuda Networks Barracuda Email Security Gateway (ESG) — CVE-2026-116606",
-      "description": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-116606",
-      "priority": "緊急（悪用確認）",
-      "search": "barracuda networks barracuda email security gateway (esg) cve-2026-116606"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-10",
-      "title": "Google Chromium — CVE-2026-125350",
-      "description": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-125350",
-      "priority": "緊急（悪用確認）",
-      "search": "google chromium cve-2026-125350"
     }
   ],
   "warnings": [],
