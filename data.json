@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01 20:58 JST",
+  "updated": "2026-12-03 03:21 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-02",
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "description": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN78644665/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "growiにおける権限チェックの欠如の脆弱性 株式会社growiが提供するgrowiには、権限チェックの欠如の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-02",
+      "title": "WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性",
+      "description": "株式会社 塚本無線が提供するWTW-NEKOには、ハードコードされた認証情報の使用の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN02532046/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "wtw-nekoにおけるハードコードされた認証情報の使用の脆弱性 株式会社 塚本無線が提供するwtw-nekoには、ハードコードされた認証情報の使用の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-02",
+      "title": "EasyCTF 機能改善版における権限チェックの欠如の脆弱性",
+      "description": "pmakinoが提供するEasyCTF 機能改善版には、権限チェックの欠如の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN88590921/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "easyctf 機能改善版における権限チェックの欠如の脆弱性 pmakinoが提供するeasyctf 機能改善版には、権限チェックの欠如の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-02",
+      "title": "OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）",
+      "description": "OpenSSL ProjectからOpenSSL Security Advisory [1st December 2026]が公開されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU93781704/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "opensslにおける脆弱性に対するアップデート（2026年12月1日） openssl projectからopenssl security advisory [1st december 2026]が公開されました。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-02",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）",
+      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU96910018/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "cisa ics advisory / ics medical advisory（2026年12月01日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-02",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94213869/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-01",
@@ -420,28 +486,6 @@
       "search": "cisa ics advisory / ics medical advisory（2026年11月19日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
     },
     {
-      "source": "JVN",
-      "date": "2026-11-19",
-      "title": "ブラウザ拡張機能「Win Bird 授業支援」におけるクロスサイトスクリプティングの脆弱性",
-      "description": "ウィンバード株式会社が提供するブラウザ拡張機能「Win Bird 授業支援」には、クロスサイトスクリプティングの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN29068051/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "ブラウザ拡張機能「win bird 授業支援」におけるクロスサイトスクリプティングの脆弱性 ウィンバード株式会社が提供するブラウザ拡張機能「win bird 授業支援」には、クロスサイトスクリプティングの脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-19",
-      "title": "複数のRuijie Networks製品におけるOSコマンドインジェクションの脆弱性",
-      "description": "Ruijie Networks Co., Ltd.が提供する複数の製品には、OSコマンドインジェクションの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN28897261/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "複数のruijie networks製品におけるosコマンドインジェクションの脆弱性 ruijie networks co., ltd.が提供する複数の製品には、osコマンドインジェクションの脆弱性が存在します。"
-    },
-    {
       "source": "CISA KEV",
       "date": "2026-11-18",
       "title": "Synology DiskStation Manager (DSM) — CVE-2024-10441",
@@ -484,50 +528,6 @@
       "cve": "CVE-2026-90436",
       "priority": "緊急（悪用確認）",
       "search": "apache axis cve-2026-90436"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-18",
-      "title": "OpenJDKにおけるヒープベースのバッファオーバーフローの脆弱性",
-      "description": "OpenJDKにはヒープベースのバッファオーバーフローの脆弱性（CVE-2026-114938）が存在します。 本脆弱性の発見者は本件を「Java4Shell」と呼称し、Base64デコード処理を高速化するための最適化処理に原因があると指摘しています。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU99608534/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "openjdkにおけるヒープベースのバッファオーバーフローの脆弱性 openjdkにはヒープベースのバッファオーバーフローの脆弱性（cve-2026-114938）が存在します。 本脆弱性の発見者は本件を「java4shell」と呼称し、base64デコード処理を高速化するための最適化処理に原因があると指摘しています。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-18",
-      "title": "ISC BINDにおける複数の脆弱性（2026年10月）",
-      "description": "ISC（Internet Systems Consortium）から、ISC BINDの複数の脆弱性が公開されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU91196958/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "isc bindにおける複数の脆弱性（2026年10月） isc（internet systems consortium）から、isc bindの複数の脆弱性が公開されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-18",
-      "title": "Androidアプリ「宮内庁参観音声ガイド- 宮内庁公式アプリ」における複数の脆弱性",
-      "description": "宮内庁が提供するAndroidアプリ「宮内庁参観音声ガイド- 宮内庁公式アプリ」には、複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN19906678/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "androidアプリ「宮内庁参観音声ガイド- 宮内庁公式アプリ」における複数の脆弱性 宮内庁が提供するandroidアプリ「宮内庁参観音声ガイド- 宮内庁公式アプリ」には、複数の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-18",
-      "title": "OpenSSLにおける脆弱性に対するアップデート（2026年11月17日）",
-      "description": "OpenSSL ProjectからOpenSSL Security Advisory [17th November 2026]が公開されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU96847970/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "opensslにおける脆弱性に対するアップデート（2026年11月17日） openssl projectからopenssl security advisory [17th november 2026]が公開されました。"
     },
     {
       "source": "CISA KEV",
