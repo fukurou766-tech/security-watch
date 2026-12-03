@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-03 03:21 JST",
+  "updated": "2026-12-04 07:11 JST",
   "items": [
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-03",
+      "title": "Acronis Acronis Backup — CVE-2026-87887",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-87887",
+      "priority": "緊急（悪用確認）",
+      "search": "acronis acronis backup cve-2026-87887"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-03",
+      "title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
+      "description": "SHIRASAGI Projectが提供するSHIRASAGIには、サーバサイドリクエストフォージェリの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN12986769/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "shirasagiにおけるサーバサイドリクエストフォージェリの脆弱性 shirasagi projectが提供するshirasagiには、サーバサイドリクエストフォージェリの脆弱性が存在します。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-02",
@@ -475,17 +497,6 @@
       "search": "softbank製airターミナル6におけるosコマンドインジェクションの脆弱性 ソフトバンク株式会社が提供するairターミナル6には、osコマンドインジェクションの脆弱性が存在します。"
     },
     {
-      "source": "JVN",
-      "date": "2026-11-20",
-      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年11月19日）",
-      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU92814490/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "cisa ics advisory / ics medical advisory（2026年11月19日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
-    },
-    {
       "source": "CISA KEV",
       "date": "2026-11-18",
       "title": "Synology DiskStation Manager (DSM) — CVE-2024-10441",
@@ -594,17 +605,6 @@
       "cve": "CVE-2026-20320",
       "priority": "緊急（悪用確認）",
       "search": "cisco broadworks cve-2026-20320"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-10",
-      "title": "Barracuda Networks Multiple Products — CVE-2026-111560",
-      "description": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-111560",
-      "priority": "緊急（悪用確認）",
-      "search": "barracuda networks multiple products cve-2026-111560"
     }
   ],
   "warnings": [],
