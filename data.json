@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-04 07:11 JST",
+  "updated": "2026-12-04 20:36 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-04",
+      "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
+      "description": "TP-Link Systems Inc.が提供するDeco BE68には、OSコマンドインジェクションの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU93684101/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "tp-link製deco be68におけるosコマンドインジェクションの脆弱性 tp-link systems inc.が提供するdeco be68には、osコマンドインジェクションの脆弱性が存在します。"
+    },
     {
       "source": "CISA KEV",
       "date": "2026-12-03",
@@ -484,17 +495,6 @@
       "cve": "CVE-2026-76466",
       "priority": "緊急（悪用確認）",
       "search": "cisco expressway series cve-2026-76466"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-20",
-      "title": "SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
-      "description": "ソフトバンク株式会社が提供するAirターミナル6には、OSコマンドインジェクションの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN64740097/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "softbank製airターミナル6におけるosコマンドインジェクションの脆弱性 ソフトバンク株式会社が提供するairターミナル6には、osコマンドインジェクションの脆弱性が存在します。"
     },
     {
       "source": "CISA KEV",
