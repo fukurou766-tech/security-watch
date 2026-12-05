@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-04 20:36 JST",
+  "updated": "2026-12-05 13:34 JST",
   "items": [
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-04",
+      "title": "Microsoft Azure API Management (APIM) — CVE-2026-139934",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-139934",
+      "priority": "緊急（悪用確認）",
+      "search": "microsoft azure api management (apim) cve-2026-139934"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-04",
+      "title": "Ping Identity PingIDM — CVE-2026-80325",
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-80325",
+      "priority": "緊急（悪用確認）",
+      "search": "ping identity pingidm cve-2026-80325"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-04",
+      "title": "Ping Identity PingIDM — CVE-2026-80326",
+      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-80326",
+      "priority": "緊急（悪用確認）",
+      "search": "ping identity pingidm cve-2026-80326"
+    },
     {
       "source": "JVN",
       "date": "2026-12-04",
@@ -572,39 +605,6 @@
       "cve": "CVE-2026-123039",
       "priority": "緊急（悪用確認）",
       "search": "check point multiple products cve-2026-123039"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-10",
-      "title": "Microsoft Office — CVE-2026-124194",
-      "description": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-124194",
-      "priority": "緊急（悪用確認）",
-      "search": "microsoft office cve-2026-124194"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-10",
-      "title": "Openwave Messaging Limited Webtop Media Transcoder — CVE-2026-111793",
-      "description": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-111793",
-      "priority": "緊急（悪用確認）",
-      "search": "openwave messaging limited webtop media transcoder cve-2026-111793"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-10",
-      "title": "Cisco BroadWorks — CVE-2026-20320",
-      "description": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-20320",
-      "priority": "緊急（悪用確認）",
-      "search": "cisco broadworks cve-2026-20320"
     }
   ],
   "warnings": [],
