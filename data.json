@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-06 13:07 JST",
+  "updated": "2026-12-07 13:23 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-07",
+      "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+      "description": "セイコーエプソン株式会社が提供する複数のインクジェットプリンターには、NULLポインタ参照の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU97751833/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "複数のセイコーエプソン製インクジェットプリンターにおけるnullポインタ参照の脆弱性 セイコーエプソン株式会社が提供する複数のインクジェットプリンターには、nullポインタ参照の脆弱性が存在します。"
+    },
     {
       "source": "CISA KEV",
       "date": "2026-12-04",
@@ -451,17 +462,6 @@
       "cve": "CVE-2026-132165",
       "priority": "緊急（悪用確認）",
       "search": "drupal core cve-2026-132165"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-24",
-      "title": "Zoraxyにおける複数の脆弱性",
-      "description": "Zoraxy Projectが提供するZoraxyには、複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN84156789/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "zoraxyにおける複数の脆弱性 zoraxy projectが提供するzoraxyには、複数の脆弱性が存在します。"
     },
     {
       "source": "CISA KEV",
