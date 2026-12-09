@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-08 17:23 JST",
+  "updated": "2026-12-09 16:46 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-09",
+      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性",
+      "description": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN47533099/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "powercmsにおけるosコマンドインジェクションの脆弱性 アルファサード株式会社が提供するpowercmsには、osコマンドインジェクションの脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-09",
+      "title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性",
+      "description": "Apache OpenOfficeのインストーラには、DLL読み込みに関する脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN72414978/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "apache openofficeのインストーラにおけるdll読み込みに関する脆弱性 apache openofficeのインストーラには、dll読み込みに関する脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-09",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94213869/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-09",
+      "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
+      "description": "CERT/CCから本件に関するアドバイザリが公表されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94173034/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性 cert/ccから本件に関するアドバイザリが公表されました。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-09",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）",
+      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94133454/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "cisa ics advisory / ics medical advisory（2026年12月08日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-08",
@@ -190,17 +245,6 @@
     },
     {
       "source": "JVN",
-      "date": "2026-12-02",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU94213869/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
-    },
-    {
-      "source": "JVN",
       "date": "2026-12-01",
       "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
       "description": "シックス・アパート株式会社が提供するMovable Typeには、OSコマンドインジェクションの脆弱性が存在します。",
@@ -286,50 +330,6 @@
       "cve": "CVE-2026-136716",
       "priority": "緊急（悪用確認）",
       "search": "drupal core cve-2026-136716"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-27",
-      "title": "EspoCRMにおけるクロスサイトスクリプティングの脆弱性",
-      "description": "EspoCRMには、クロスサイトスクリプティングの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN36592422/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "espocrmにおけるクロスサイトスクリプティングの脆弱性 espocrmには、クロスサイトスクリプティングの脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-27",
-      "title": "スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性",
-      "description": "デジタル庁が提供するスマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」には、入力リストによる制限が不十分なことに起因する複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN19729125/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性 デジタル庁が提供するスマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」には、入力リストによる制限が不十分なことに起因する複数の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-26",
-      "title": "Androidアプリ「東京消防庁公式アプリ」におけるパストラバーサルの脆弱性",
-      "description": "東京消防庁が提供するAndroidアプリ「東京消防庁公式アプリ」には、パストラバーサルの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN16383801/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "androidアプリ「東京消防庁公式アプリ」におけるパストラバーサルの脆弱性 東京消防庁が提供するandroidアプリ「東京消防庁公式アプリ」には、パストラバーサルの脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-11-26",
-      "title": "baserCMSにおける複数の脆弱性",
-      "description": "baserCMSユーザー会が提供するbaserCMSには、複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN25972114/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "basercmsにおける複数の脆弱性 basercmsユーザー会が提供するbasercmsには、複数の脆弱性が存在します。"
     },
     {
       "source": "CISA KEV",
