@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-10 20:22 JST",
+  "updated": "2026-12-11 21:10 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-11",
+      "title": "東芝テック製複合機における安全ではない初期設定の問題",
+      "description": "東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU95465400/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "東芝テック製複合機における安全ではない初期設定の問題 東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-11",
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "description": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN08613919/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "growiにおける権限チェックの欠如の脆弱性 株式会社growiが提供するgrowiには、権限チェックの欠如の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-11",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94213869/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-11",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU95366678/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "cisa ics advisory / ics medical advisory（2026年12月10日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-10",
+      "title": "JetBrains TeamCity — CVE-2026-136858",
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-136858",
+      "priority": "緊急（悪用確認）",
+      "search": "jetbrains teamcity cve-2026-136858"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-10",
+      "title": "Fortinet FortiAnalyzer and FortiManager — CVE-2026-147577",
+      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-147577",
+      "priority": "緊急（悪用確認）",
+      "search": "fortinet fortianalyzer and fortimanager cve-2026-147577"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-10",
+      "title": "Palo Alto Networks PAN-OS — CVE-2026-0342",
+      "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-0342",
+      "priority": "緊急（悪用確認）",
+      "search": "palo alto networks pan-os cve-2026-0342"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-10",
+      "title": "Microsoft Windows — CVE-2026-105519",
+      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-105519",
+      "priority": "緊急（悪用確認）",
+      "search": "microsoft windows cve-2026-105519"
+    },
     {
       "source": "JVN",
       "date": "2026-12-10",
@@ -158,17 +246,6 @@
     {
       "source": "JVN",
       "date": "2026-12-09",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU94213869/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-09",
       "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
       "description": "CERT/CCから本件に関するアドバイザリが公表されました。",
       "action": "公式の対策情報を確認してください。",
@@ -308,39 +385,6 @@
       "cve": "",
       "priority": "要確認",
       "search": "shirasagiにおけるサーバサイドリクエストフォージェリの脆弱性 shirasagi projectが提供するshirasagiには、サーバサイドリクエストフォージェリの脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-02",
-      "title": "GROWIにおける権限チェックの欠如の脆弱性",
-      "description": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN78644665/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "growiにおける権限チェックの欠如の脆弱性 株式会社growiが提供するgrowiには、権限チェックの欠如の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-02",
-      "title": "WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性",
-      "description": "株式会社 塚本無線が提供するWTW-NEKOには、ハードコードされた認証情報の使用の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN02532046/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "wtw-nekoにおけるハードコードされた認証情報の使用の脆弱性 株式会社 塚本無線が提供するwtw-nekoには、ハードコードされた認証情報の使用の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-02",
-      "title": "EasyCTF 機能改善版における権限チェックの欠如の脆弱性",
-      "description": "pmakinoが提供するEasyCTF 機能改善版には、権限チェックの欠如の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN88590921/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "easyctf 機能改善版における権限チェックの欠如の脆弱性 pmakinoが提供するeasyctf 機能改善版には、権限チェックの欠如の脆弱性が存在します。"
     },
     {
       "source": "CISA KEV",
@@ -561,50 +605,6 @@
       "cve": "CVE-2026-134624",
       "priority": "緊急（悪用確認）",
       "search": "n-able mailassure cve-2026-134624"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-20",
-      "title": "Apache Roller — CVE-2026-129448",
-      "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-129448",
-      "priority": "緊急（悪用確認）",
-      "search": "apache roller cve-2026-129448"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-20",
-      "title": "Broadcom VMware vCenter — CVE-2026-123890",
-      "description": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-123890",
-      "priority": "緊急（悪用確認）",
-      "search": "broadcom vmware vcenter cve-2026-123890"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-20",
-      "title": "SAP NetWeaver — CVE-2025-42884",
-      "description": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2025-42884",
-      "priority": "緊急（悪用確認）",
-      "search": "sap netweaver cve-2025-42884"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-20",
-      "title": "Cisco Expressway Series — CVE-2026-76466",
-      "description": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-76466",
-      "priority": "緊急（悪用確認）",
-      "search": "cisco expressway series cve-2026-76466"
     }
   ],
   "warnings": [],
