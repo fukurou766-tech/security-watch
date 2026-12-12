@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-11 21:10 JST",
+  "updated": "2026-12-12 21:23 JST",
   "items": [
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-11",
+      "title": "Vite Vite — CVE-2026-140097",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-140097",
+      "priority": "緊急（悪用確認）",
+      "search": "vite vite cve-2026-140097"
+    },
     {
       "source": "JVN",
       "date": "2026-12-11",
@@ -594,17 +605,6 @@
       "cve": "CVE-2026-133968",
       "priority": "緊急（悪用確認）",
       "search": "project monai monai label cve-2026-133968"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-11-23",
-      "title": "N-able MailAssure — CVE-2026-134624",
-      "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-134624",
-      "priority": "緊急（悪用確認）",
-      "search": "n-able mailassure cve-2026-134624"
     }
   ],
   "warnings": [],
