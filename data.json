@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-13 19:07 JST",
+  "updated": "2026-12-14 19:53 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-14",
+      "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
+      "description": "サイボウズ株式会社が提供するサイボウズ リモートサービスには、重要な機能に対する認証の欠如の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN73724633/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性 サイボウズ株式会社が提供するサイボウズ リモートサービスには、重要な機能に対する認証の欠如の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-14",
+      "title": "決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
+      "description": "みずほファクター株式会社が提供する決済ナビEC-CUBE決済モジュールには、複数の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN40700717/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "決済ナビec-cube決済モジュールにおける複数の脆弱性 みずほファクター株式会社が提供する決済ナビec-cube決済モジュールには、複数の脆弱性が存在します。"
+    },
     {
       "source": "CISA KEV",
       "date": "2026-12-11",
@@ -365,17 +387,6 @@
       "search": "ping identity pingidm cve-2026-80326"
     },
     {
-      "source": "JVN",
-      "date": "2026-12-04",
-      "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
-      "description": "TP-Link Systems Inc.が提供するDeco BE68には、OSコマンドインジェクションの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU93684101/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "tp-link製deco be68におけるosコマンドインジェクションの脆弱性 tp-link systems inc.が提供するdeco be68には、osコマンドインジェクションの脆弱性が存在します。"
-    },
-    {
       "source": "CISA KEV",
       "date": "2026-12-03",
       "title": "Acronis Acronis Backup — CVE-2026-87887",
@@ -385,17 +396,6 @@
       "cve": "CVE-2026-87887",
       "priority": "緊急（悪用確認）",
       "search": "acronis acronis backup cve-2026-87887"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-03",
-      "title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
-      "description": "SHIRASAGI Projectが提供するSHIRASAGIには、サーバサイドリクエストフォージェリの脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN12986769/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "shirasagiにおけるサーバサイドリクエストフォージェリの脆弱性 shirasagi projectが提供するshirasagiには、サーバサイドリクエストフォージェリの脆弱性が存在します。"
     },
     {
       "source": "CISA KEV",
