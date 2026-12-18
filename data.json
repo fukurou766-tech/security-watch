@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-17 12:22 JST",
+  "updated": "2026-12-18 11:32 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-18",
+      "title": "SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
+      "description": "ソフトバンク株式会社が提供するAirターミナル6には、OSコマンドインジェクションの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN64740097/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "softbank製airターミナル6におけるosコマンドインジェクションの脆弱性 ソフトバンク株式会社が提供するairターミナル6には、osコマンドインジェクションの脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-18",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94213869/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-18",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
+      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU94611426/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "cisa ics advisory / ics medical advisory（2026年12月17日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-17",
+      "title": "Barracuda Networks Email Security Gateway (ESG) — CVE-2026-151754",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-151754",
+      "priority": "緊急（悪用確認）",
+      "search": "barracuda networks email security gateway (esg) cve-2026-151754"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-17",
+      "title": "Drupal Core — CVE-2026-154269",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-154269",
+      "priority": "緊急（悪用確認）",
+      "search": "drupal core cve-2026-154269"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-17",
+      "title": "Ping Identity PingAM — CVE-2026-133146",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-133146",
+      "priority": "緊急（悪用確認）",
+      "search": "ping identity pingam cve-2026-133146"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-17",
+      "title": "三菱電機製GX Works3における認証回避の脆弱性",
+      "description": "三菱電機株式会社が提供するGX Works3のブロックパスワード設定機能には、認証回避の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU91053774/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "三菱電機製gx works3における認証回避の脆弱性 三菱電機株式会社が提供するgx works3のブロックパスワード設定機能には、認証回避の脆弱性が存在します。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-17",
@@ -33,17 +110,6 @@
       "cve": "",
       "priority": "要確認",
       "search": "crystals-kyberおよびcrystals-dilithiumにおけるrowhammer攻撃を利用した秘密鍵漏えいの脆弱性 cert/ccから本件に関するアドバイザリが公表されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-17",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "description": "Siemensから各製品向けのアドバイザリが公表されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU94213869/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "siemens製品に対するアップデート（2026年12月） siemensから各製品向けのアドバイザリが公表されました。"
     },
     {
       "source": "CISA KEV",
@@ -508,39 +574,6 @@
       "search": "microsoft windows cve-2026-105519"
     },
     {
-      "source": "JVN",
-      "date": "2026-12-10",
-      "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
-      "description": "株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、解放済みメモリ使用の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU90818181/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "キーエンス製kv studioおよびkv replay viewerにおける解放済みメモリ使用の脆弱性 株式会社キーエンスが提供するkv studioおよびkv replay viewerには、解放済みメモリ使用の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-10",
-      "title": "キーエンス製VT STUDIOにおける複数の脆弱性",
-      "description": "株式会社キーエンスが提供するVT STUDIOには、複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU96566295/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "キーエンス製vt studioにおける複数の脆弱性 株式会社キーエンスが提供するvt studioには、複数の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-10",
-      "title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
-      "description": "株式会社キーエンスが提供する複数の製品には、XML外部エンティティ参照（XXE）の不適切な制限の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU98062224/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "キーエンス製複数製品におけるxml外部エンティティ参照（xxe）の不適切な制限の脆弱性 株式会社キーエンスが提供する複数の製品には、xml外部エンティティ参照（xxe）の不適切な制限の脆弱性が存在します。"
-    },
-    {
       "source": "CISA KEV",
       "date": "2026-12-09",
       "title": "Meta Platforms WhatsApp — CVE-2026-23871",
@@ -572,39 +605,6 @@
       "cve": "CVE-2026-142748",
       "priority": "緊急（悪用確認）",
       "search": "microsoft .net framework cve-2026-142748"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-09",
-      "title": "F5 BIG-IP APM — CVE-2026-145717",
-      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-145717",
-      "priority": "緊急（悪用確認）",
-      "search": "f5 big-ip apm cve-2026-145717"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-09",
-      "title": "F5 AI Guardrails and Red Team — CVE-2026-144435",
-      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-144435",
-      "priority": "緊急（悪用確認）",
-      "search": "f5 ai guardrails and red team cve-2026-144435"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-09",
-      "title": "Cisco Secure Email Gateway — CVE-2026-131530",
-      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-131530",
-      "priority": "緊急（悪用確認）",
-      "search": "cisco secure email gateway cve-2026-131530"
     }
   ],
   "warnings": [],
