@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-20 11:04 JST",
+  "updated": "2026-12-21 11:25 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-21",
+      "title": "Cente MQTTcにおける境界外読み取りの脆弱性",
+      "description": "DMG MORI Digital株式会社が開発し、NXTech株式会社が提供するCente MQTTcには、境界外読み取りの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU99894117/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "cente mqttcにおける境界外読み取りの脆弱性 dmg mori digital株式会社が開発し、nxtech株式会社が提供するcente mqttcには、境界外読み取りの脆弱性が存在します。"
+    },
     {
       "source": "CISA KEV",
       "date": "2026-12-18",
@@ -594,17 +605,6 @@
       "cve": "",
       "priority": "要確認",
       "search": "growiにおける権限チェックの欠如の脆弱性 株式会社growiが提供するgrowiには、権限チェックの欠如の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-11",
-      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
-      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU95366678/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "cisa ics advisory / ics medical advisory（2026年12月10日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
     }
   ],
   "warnings": [],
