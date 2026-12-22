@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-21 11:25 JST",
+  "updated": "2026-12-22 13:00 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-22",
+      "title": "Movable Typeにおける複数の脆弱性",
+      "description": "シックス・アパート株式会社が提供するMovable Typeには、複数の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN87281170/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "movable typeにおける複数の脆弱性 シックス・アパート株式会社が提供するmovable typeには、複数の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-22",
+      "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+      "description": "Yoast BVが提供するWordPress用プラグインYoast SEO Freeには、権限チェック欠如の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN76673568/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "wordpress用プラグインyoast seo freeにおける権限チェック欠如の脆弱性 yoast bvが提供するwordpress用プラグインyoast seo freeには、権限チェック欠如の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-21",
+      "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
+      "description": "株式会社はてなが提供するmackerel-agentには、アクセス制限不備の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU96673373/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "mackerel-agentにおけるアクセス制限不備の脆弱性 株式会社はてなが提供するmackerel-agentには、アクセス制限不備の脆弱性が存在します。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-21",
@@ -572,39 +605,6 @@
       "cve": "",
       "priority": "要確認",
       "search": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性 サイボウズ株式会社が提供するサイボウズ リモートサービスには、重要な機能に対する認証の欠如の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-14",
-      "title": "決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
-      "description": "みずほファクター株式会社が提供する決済ナビEC-CUBE決済モジュールには、複数の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN40700717/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "決済ナビec-cube決済モジュールにおける複数の脆弱性 みずほファクター株式会社が提供する決済ナビec-cube決済モジュールには、複数の脆弱性が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-11",
-      "title": "東芝テック製複合機における安全ではない初期設定の問題",
-      "description": "東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU95465400/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "東芝テック製複合機における安全ではない初期設定の問題 東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-11",
-      "title": "GROWIにおける権限チェックの欠如の脆弱性",
-      "description": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN08613919/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "growiにおける権限チェックの欠如の脆弱性 株式会社growiが提供するgrowiには、権限チェックの欠如の脆弱性が存在します。"
     }
   ],
   "warnings": [],
