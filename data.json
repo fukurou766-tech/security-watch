@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-22 13:00 JST",
+  "updated": "2026-12-23 12:27 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-23",
+      "title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+      "description": "株式会社イーシーキューブが提供するEC-CUBE 3系には、代替パスまたはチャネルを使用した認証回避の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN03446866/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "ec-cube 3系における代替パスまたはチャネルを使用した認証回避の脆弱性 株式会社イーシーキューブが提供するec-cube 3系には、代替パスまたはチャネルを使用した認証回避の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-23",
+      "title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+      "description": "Saturday Driveが提供するWordPress用プラグインNinja Formsには、複数の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN15964389/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "wordpress用プラグインninja formsにおける複数の脆弱性 saturday driveが提供するwordpress用プラグインninja formsには、複数の脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-23",
+      "title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+      "description": "OpenSSL ProjectからOpenSSL Security Advisory [22nd December 2026]が公開されました。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU99579794/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "opensslの脆弱性に関するアップデート（2026年12月22日） openssl projectからopenssl security advisory [22nd december 2026]が公開されました。"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-22",
+      "title": "ServiceNow ServiceNow AI Platform — CVE-2026-138442",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-138442",
+      "priority": "緊急（悪用確認）",
+      "search": "servicenow servicenow ai platform cve-2026-138442"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-22",
+      "title": "Apple iOS and iPadOS — CVE-2026-145459",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-145459",
+      "priority": "緊急（悪用確認）",
+      "search": "apple ios and ipados cve-2026-145459"
+    },
     {
       "source": "JVN",
       "date": "2026-12-22",
@@ -49,7 +104,7 @@
       "source": "CISA KEV",
       "date": "2026-12-18",
       "title": "Acronis Acronis Backup — CVE-2026-152070",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "cve": "CVE-2026-152070",
@@ -314,7 +369,7 @@
       "date": "2026-12-16",
       "title": "Vercel Next.js — CVE-2025-29927",
       "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "cve": "CVE-2025-29927",
       "priority": "緊急（悪用確認）",
@@ -486,28 +541,6 @@
       "search": "fortinet fortiweb cve-2026-142383"
     },
     {
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — CVE-2026-131524",
-      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-131524",
-      "priority": "緊急（悪用確認）",
-      "search": "cisco secure firewall adaptive security appliance (asa) software and secure firewall threat defense (ftd) software cve-2026-131524"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "title": "Microsoft Windows — CVE-2026-145705",
-      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-145705",
-      "priority": "緊急（悪用確認）",
-      "search": "microsoft windows cve-2026-145705"
-    },
-    {
       "source": "JVN",
       "date": "2026-12-16",
       "title": "Hinemosにおける認証不備の脆弱性",
@@ -572,39 +605,6 @@
       "cve": "",
       "priority": "要確認",
       "search": "smartosの複数のバージョンにおけるosコマンドインジェクションの脆弱性 cert/ccから本件に関するアドバイザリが公表されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-16",
-      "title": "SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性",
-      "description": "CERT/CCから本件に関するアドバイザリが公表されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU91554235/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "smartosにおけるadtranおよびsmartrgルーターに影響を与える複数の脆弱性 cert/ccから本件に関するアドバイザリが公表されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-16",
-      "title": "MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性",
-      "description": "CERT/CCから本件に関するアドバイザリが公表されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU90965513/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "mediatek wifi apドライバにおけるヒープベースのバッファオーバーフローの脆弱性 cert/ccから本件に関するアドバイザリが公表されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-14",
-      "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
-      "description": "サイボウズ株式会社が提供するサイボウズ リモートサービスには、重要な機能に対する認証の欠如の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN73724633/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性 サイボウズ株式会社が提供するサイボウズ リモートサービスには、重要な機能に対する認証の欠如の脆弱性が存在します。"
     }
   ],
   "warnings": [],
