@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-23 12:27 JST",
+  "updated": "2026-12-24 12:32 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-24",
+      "title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
+      "description": "株式会社デジジャパンが提供するスマートフォンアプリ「ASTEMPO SMART plus」には、認証情報の不十分な保護の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN57662308/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "スマートフォンアプリ「astempo smart plus」における認証情報の不十分な保護の脆弱性 株式会社デジジャパンが提供するスマートフォンアプリ「astempo smart plus」には、認証情報の不十分な保護の脆弱性が存在します。"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "title": "Quantum CatDV — CVE-2026-156442",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-156442",
+      "priority": "緊急（悪用確認）",
+      "search": "quantum catdv cve-2026-156442"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "title": "Quantum CatDV — CVE-2026-156441",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-156441",
+      "priority": "緊急（悪用確認）",
+      "search": "quantum catdv cve-2026-156441"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "title": "Six Apart Movable Type — CVE-2026-125615",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-125615",
+      "priority": "緊急（悪用確認）",
+      "search": "six apart movable type cve-2026-125615"
+    },
+    {
+      "source": "CISA KEV",
+      "date": "2026-12-23",
+      "title": "Six Apart Movable Type — CVE-2026-144980",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "cve": "CVE-2026-144980",
+      "priority": "緊急（悪用確認）",
+      "search": "six apart movable type cve-2026-144980"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-23",
+      "title": "GROWIにおける情報漏えいの脆弱性",
+      "description": "株式会社GROWIが提供するGROWIには、情報漏えいの脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN29322985/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "growiにおける情報漏えいの脆弱性 株式会社growiが提供するgrowiには、情報漏えいの脆弱性が存在します。"
+    },
+    {
+      "source": "JVN",
+      "date": "2026-12-23",
+      "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "description": "株式会社キーエンスが提供するSafety Device Configuratorには、XML外部エンティティ参照（XXE）の不適切な制限の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/vu/JVNVU92853521/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "キーエンス製safety device configuratorにおけるxml外部エンティティ参照（xxe）の不適切な制限の脆弱性 株式会社キーエンスが提供するsafety device configuratorには、xml外部エンティティ参照（xxe）の不適切な制限の脆弱性が存在します。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-23",
@@ -497,50 +574,6 @@
       "search": "liferay portal and dxp cve-2024-25608"
     },
     {
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "title": "Argo Project Argo CD — CVE-2024-37152",
-      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2024-37152",
-      "priority": "緊急（悪用確認）",
-      "search": "argo project argo cd cve-2024-37152"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "title": "Apache Tomcat — CVE-2023-45648",
-      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2023-45648",
-      "priority": "緊急（悪用確認）",
-      "search": "apache tomcat cve-2023-45648"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "title": "Zyxel Multiple Firewalls — CVE-2022-0342",
-      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2022-0342",
-      "priority": "緊急（悪用確認）",
-      "search": "zyxel multiple firewalls cve-2022-0342"
-    },
-    {
-      "source": "CISA KEV",
-      "date": "2026-12-16",
-      "title": "Fortinet FortiWeb — CVE-2026-142383",
-      "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "cve": "CVE-2026-142383",
-      "priority": "緊急（悪用確認）",
-      "search": "fortinet fortiweb cve-2026-142383"
-    },
-    {
       "source": "JVN",
       "date": "2026-12-16",
       "title": "Hinemosにおける認証不備の脆弱性",
@@ -572,39 +605,6 @@
       "cve": "",
       "priority": "要確認",
       "search": "necパーソナルコンピュータ製タブレットのandroid verified boot機能において既知のテスト用鍵がそのまま使用されている問題 necパーソナルコンピュータ株式会社が提供する複数のタブレットのavb（android verified boot）機能では、aosp（android open source project）で公開されているテスト用の鍵をそのまま使用しています。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-16",
-      "title": "Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
-      "description": "The Apache Software Foundationから、Apache Tomcatの17件の脆弱性に関するアドバイザリが公開されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU92029921/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "apache tomcatの脆弱性に関するアップデート（2026年12月15日） the apache software foundationから、apache tomcatの17件の脆弱性に関するアドバイザリが公開されました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-16",
-      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
-      "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU92950774/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "cisa ics advisory / ics medical advisory（2026年12月15日） 米国cisaがcisa ics advisory / ics medical advisoryを公表しました。"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-16",
-      "title": "SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
-      "description": "CERT/CCから本件に関するアドバイザリが公表されました。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/vu/JVNVU91150771/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "smartosの複数のバージョンにおけるosコマンドインジェクションの脆弱性 cert/ccから本件に関するアドバイザリが公表されました。"
     }
   ],
   "warnings": [],
