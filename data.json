@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-27 11:41 JST",
+  "updated": "2026-12-28 12:01 JST",
   "items": [
+    {
+      "source": "JVN",
+      "date": "2026-12-28",
+      "title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+      "description": "TeraTerm Projectが提供するTera Termおよび同梱のTTSSH2プラグイン、TTProxyプラグインには、複数の脆弱性が存在します。",
+      "action": "公式の対策情報を確認してください。",
+      "url": "https://jvn.jp/jp/JVN95360045/",
+      "cve": "",
+      "priority": "要確認",
+      "search": "tera termおよび同梱のプラグインにおける複数の脆弱性 teraterm projectが提供するtera termおよび同梱のttssh2プラグイン、ttproxyプラグインには、複数の脆弱性が存在します。"
+    },
     {
       "source": "JVN",
       "date": "2026-12-25",
@@ -594,17 +605,6 @@
       "cve": "CVE-2024-25608",
       "priority": "緊急（悪用確認）",
       "search": "liferay portal and dxp cve-2024-25608"
-    },
-    {
-      "source": "JVN",
-      "date": "2026-12-16",
-      "title": "Hinemosにおける認証不備の脆弱性",
-      "description": "株式会社NTTデータ先端技術が提供するHinemosには、認証不備の脆弱性が存在します。",
-      "action": "公式の対策情報を確認してください。",
-      "url": "https://jvn.jp/jp/JVN11272932/",
-      "cve": "",
-      "priority": "要確認",
-      "search": "hinemosにおける認証不備の脆弱性 株式会社nttデータ先端技術が提供するhinemosには、認証不備の脆弱性が存在します。"
     }
   ],
   "warnings": [],
